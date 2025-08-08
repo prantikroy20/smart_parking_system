@@ -1,0 +1,20 @@
+# Core dependencies
+numpy>=1.19.0
+opencv-python>=4.5.0
+paddlepaddle>=2.0.0
+paddleocr>=2.0.0
+torch>=1.7.0
+torchvision>=0.8.0
+ultralytics>=8.0.0
+
+# Database
+mysqlclient>=2.0.0
+psycopg2-binary>=2.8.0
+
+# GUI
+tkinter>=8.6.0
+
+# Utilities
+pillow>=8.0.0
+matplotlib>=3.3.0
+python-dotenv>=0.15.0
