@@ -229,4 +229,5 @@ This automated parking system provides a comprehensive solution for managing par
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the LICENSE file for details.#   s m a r t _ p a r k i n g _ s y s t e m  
+ 
